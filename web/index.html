@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layout com Modais</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="box b1" data-modal="1">1</div>
+    <div class="box b2" data-modal="2">2</div>
+    <div class="box b3" data-modal="3">3</div>
+    <div class="box b4" data-modal="4">4</div>
+    <div class="box b5" data-modal="5">5</div>
+    <div class="box b6" data-modal="6">6</div>
+    <div class="box b7" data-modal="7">7</div>
+    <div class="box b8" data-modal="8">8</div>
+    <div class="box b9" data-modal="9">9</div>
+    <div class="box b10" data-modal="10">10</div>
+    <div class="box b11" data-modal="11">11</div>
+  </div>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2 id="modal-title">Título</h2>
+      <p id="modal-text">
+        <div class="item">
+          <span>Modelo: XYZ | Preço: R$ XXX.XXX,XX</span>
+          <button class="btn-vender">Vender</button>
+        </div>
+        <div class="item">
+          <span>Modelo: XYZ5 | Preço: R$ XXX.XXX,XX</span>
+          <button class="btn-vender">Vender</button>
+        </div>
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
